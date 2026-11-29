@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "choi-yoo-kim-kwon-won-healing-chains",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/choi-yoo-kim-kwon-won-healing-chains",
-  "site_url": "https://papers.trureturing.org/choi-yoo-kim-kwon-won-healing-chains/",
   "doi": "10.5281/zenodo.24487234",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/choi-yoo-kim-kwon-won-healing-chains",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/choi-yoo-kim-kwon-won-healing-chains/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "choi-yoo-kim-kwon-won-healing-chains"
 }
